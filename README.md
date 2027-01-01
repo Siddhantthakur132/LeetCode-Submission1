@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0075-sort-colors) |
+| [0152-maximum-product-subarray](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0283-move-zeroes) |
@@ -79,4 +80,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0075-sort-colors) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/Siddhantthakur132/LeetCode-Submission1/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
